@@ -707,9 +707,9 @@ var KR_HOL = { '2026-1-1': '신정', '2026-2-16': '설날', '2026-2-17': '설날
  function notices(list){
   list=(list||[]).slice().sort((a,b)=>(!!a.pin!==!!b.pin)?(a.pin?-1:1):(a.date<b.date?1:-1));
   const box=document.getElementById('nt-list'),more=document.getElementById('nt-more'),N=5;
-  const row=(n,i)=>'<details class="'+(n.pin?'pin':'')+'"'+(i>=N?' data-x hidden':'')+'><summary><time>'+esc(n.date)+'</time><span>'+(n.pin?'📌 ':'')+esc(n.title)+'</span></summary><p>'+esc(n.body)+'</p></details>';
+  const row=(n,i)=>'<details class="'+(n.pin?'pin':'')+'"'+(i>=N?' data-x hidden':'')+'><summary><time>'+(n.pin?'':esc(n.date))+'</time><span>'+(n.pin?'📌 ':'')+esc(n.title)+'</span></summary><p>'+esc(n.body)+'</p></details>';
   box.innerHTML=list.map(row).join('');
-  const latest=list.map(n=>n.date).sort().pop();if(latest)document.getElementById('nt-upd').textContent='최근 업데이트 '+latest;
+  const latest=list.filter(n=>!n.pin).map(n=>n.date).sort().pop();if(latest)document.getElementById('nt-upd').textContent='최근 업데이트 '+latest;
   if(list.length>N){more.hidden=false;more.onclick=()=>{box.querySelectorAll('[data-x]').forEach(e=>e.hidden=false);more.hidden=true}}
  }
  render();
