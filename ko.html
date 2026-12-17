@@ -705,7 +705,7 @@ var KR_HOL = { '2026-1-1': '신정', '2026-2-16': '설날', '2026-2-17': '설날
  }
  const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
  function notices(list){
-  list=(list||[]).slice().sort((a,b)=>(!!a.pin!==!!b.pin)?(a.pin?-1:1):(a.date<b.date?1:-1));
+  const _t=new Date(Date.now()+9*36e5).toISOString().slice(0,10);list=(list||[]).filter(n=>n.pin||!n.date||n.date<=_t).map(n=>n.archive?Object.assign({},n,{title:'보관 > '+n.title}):n).sort((a,b)=>(!!a.pin!==!!b.pin)?(a.pin?-1:1):(!!a.archive!==!!b.archive)?(a.archive?1:-1):(a.date<b.date?1:-1));
   const box=document.getElementById('nt-list'),more=document.getElementById('nt-more'),N=5;
   const row=(n,i)=>'<details class="'+(n.pin?'pin':'')+'"'+(i>=N?' data-x hidden':'')+'><summary><time>'+(n.pin?'':esc(n.date))+'</time><span>'+(n.pin?'📌 ':'')+esc(n.title)+'</span></summary><p>'+esc(n.body)+'</p></details>';
   box.innerHTML=list.map(row).join('');
