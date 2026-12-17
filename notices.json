@@ -30,25 +30,29 @@
    "date": "2026-12-17",
    "title": "Note from Peter — Regular wage reports go monthly from January 2027",
    "body": "A payroll change for HQ calendars. Korean employers now report regular employees' wages to the tax office twice a year, on a simplified payment statement. As the law stands today, wages paid from January 1, 2027 must be reported every month, by the end of the following month.\n\nTwo dates to note:\n・February 1, 2027: the last half-year report, for wages paid July–December 2026.\n・March 2, 2027: the first monthly report, for January wages.\n\nA bill to drop the monthly rule has been proposed, so I'm watching it. Until then, please ask your payroll provider whether they are ready, and send HQ-paid compensation details every month.",
-   "auto": true
+   "auto": true,
+   "archive": true
   },
   {
    "date": "2026-12-16",
    "title": "Note from Peter — Small Korean team? Apply by December 31 to file withholding tax twice a year",
    "body": "If your Korean entity is small, you may not need to file withholding tax every month. An employer with 20 or fewer regular employees, based on the prior-year average of month-end headcount, can ask its tax office to file and pay twice a year instead. Finance and insurance businesses don't qualify on headcount.\n\nTo start with January–June 2027, apply by December 31. That half's tax would then be due in July. The next window is June.\n\nIt isn't right for everyone: some items still follow the monthly deadline, and HQ must plan for one larger payment. If you're unsure whether it suits you, just message me.",
-   "auto": true
+   "auto": true,
+   "archive": true
   },
   {
    "date": "2026-12-15",
    "title": "Note from Peter — Check your HomeTax access before the January rush",
    "body": "January is the busiest month of Korea's tax year: the VAT final return for July–December and the start of employees' year-end settlement land within a few weeks. The filings themselves rarely cause the trouble; access does. This week, check that the person who files for your company can still log in to HomeTax, that the company's digital certificate has not expired, and that the right staff are registered for the right tasks. If your accountant or I file for you, confirm our agent authorisation is still active. Fixing a lapsed certificate in late January, with a deadline looming, is a stress you don't need.",
-   "auto": true
+   "auto": true,
+   "archive": true
   },
   {
    "date": "2026-12-14",
    "title": "Note from Peter — Overdue receivables: collect the write-off evidence now",
    "body": "Before the books close, take one more look at receivables that have gone quiet. In Korea, a bad-debt write-off is not deductible just because you booked an allowance; the tax law expects evidence that the debt is actually uncollectible, such as written demands, the debtor's closure or insolvency records, or a court or collection outcome. So this week, list the overdue balances, ask your sales team what really happened, and gather the paperwork now while people still remember. If a balance is owed by a group company, talk to me first, because writing off intercompany debt raises different questions.",
-   "auto": true
+   "auto": true,
+   "archive": true
   },
   {
    "date": "2026-12-13",
@@ -59,25 +63,29 @@
    "date": "2026-12-12",
    "title": "Note from Peter — Unused annual leave: check balances before year-end",
    "body": "If your Korean entity tracks annual leave on a calendar-year basis, December is the month to check unused days.\n\nUnder the Labor Standards Act, leave that is not used within its year generally has to be paid out as an unused-leave allowance. The exception is when the company has run the formal leave-promotion procedure, with written notices sent on time.\n\nThe allowance is wages, so it runs through payroll and is taxed as employment income. Please tell HQ about the cost now, and send me your leave balances if you would like a quick check before the January payroll.",
-   "auto": true
+   "auto": true,
+   "archive": true
   },
   {
    "date": "2026-12-11",
    "title": "Note from Peter — Year-end FX revaluation: book rate vs tax rate",
    "body": "A year-end question I often get from HQ finance teams: which exchange rate should the Korean entity use for foreign-currency balances, such as payables to HQ, at December 31?\n\nFor Korean corporate tax, a non-financial company uses the rate on the transaction date unless it has filed to use the year-end base rate instead. That election is filed with the corporate tax return, and once chosen it generally must be kept for five business years.\n\nSo a year-end revaluation in your books does not by itself change the tax treatment. If your group reports at closing rates, let's decide before the March filing which method fits best.",
-   "auto": true
+   "auto": true,
+   "archive": true
   },
   {
    "date": "2026-12-10",
    "title": "Note from Peter — Unpaid 2026 wages are treated as paid by year-end",
    "body": "A December payroll point worth a quick look. For Korean withholding tax, unpaid salary does not escape the year. If wages for January to November are still unpaid on December 31, they are treated as paid on December 31, so the tax goes into the January withholding return. December pay not paid by the end of February is treated as paid on that last day of February. A profit-appropriation bonus decided in November or December follows the same end-of-February rule.\n\nIf any 2026 bonuses or salary catch-ups are still pending, I suggest agreeing the timing with HQ now so withholding and year-end settlement line up. Happy to review your list.",
-   "auto": true
+   "auto": true,
+   "archive": true
   },
   {
    "date": "2026-12-09",
    "title": "Note from Peter — Year-end donations: deductible only when paid",
    "body": "A year-end tip on donations from your Korean entity.\n\nFor corporate tax, a donation counts in the year it is actually paid, not the year it is promised or booked. If your team accrues a December donation but the cash goes out in January, the deduction moves to 2027. A promissory note doesn't count as payment until it is settled.\n\nBefore December 31:\n・List any donations HQ or local management has pledged for 2026.\n・Pay the ones you want deducted this year, and keep the official donation receipt.\n・Check the recipient's category, since the deduction limit depends on it.\n\nIf you're unsure how a donation will be treated, just message me.",
-   "auto": true
+   "auto": true,
+   "archive": true
   },
   {
    "date": "2026-12-08",
@@ -88,25 +96,29 @@
    "date": "2026-12-07",
    "title": "Note from Peter — DC retirement pension: is this year's contribution paid on time?",
    "body": "A December check for Korean entities with a defined-contribution (DC) retirement pension plan.\n\nUnder Korean law, the employer must pay at least one-twelfth of each employee's annual wages into the DC account, at least once a year, on the date set in the plan rules. If that date falls in December, now is the time to prepare. If the contribution is paid late, late-payment interest can apply, and employees who leave may raise the shortfall.\n\nThis week:\n・Check the payment date written in your plan rules.\n・Recalculate the amount using full 2026 wages, including any bonuses that count as wages.\n・Make sure HQ approves the cash in time.\n\nIf you're unsure how your plan is set up, just message me.",
-   "auto": true
+   "auto": true,
+   "archive": true
   },
   {
    "date": "2026-12-06",
    "title": "Note from Peter — Assignees leaving Korea at year-end: settle tax in the final payroll",
    "body": "If an assignee is finishing in Korea this month, a short checklist helps everyone.\n\nWhen someone leaves mid-assignment, the employer settles their Korean income tax for the year through the final payroll, rather than waiting for the usual year-end settlement. So please collect their deduction receipts and any HQ-paid compensation details before the last pay run.\n\nTwo more points:\n・Depending on their nationality, they may be able to claim a lump-sum refund of National Pension contributions on leaving Korea.\n・Report the loss of eligibility for social insurance on time.\n\nIf someone is leaving soon, just message me and we'll plan it together.",
-   "auto": true
+   "auto": true,
+   "archive": true
   },
   {
    "date": "2026-12-05",
    "title": "Note from Peter — Company cars: check the insurance and logbook before year-end",
    "body": "Before the year closes, a quick check on company cars. If your Korean entity owns or leases passenger cars, the corporate tax deduction depends on two things. First, each car needs an employees-only business-use insurance policy. Second, if a car's annual costs (depreciation or lease, fuel, repairs, insurance) go above KRW 15 million, you need a driving logbook to deduct more than that amount. Logbooks are hard to rebuild from memory in March.\n\nThis month:\n・Confirm each car's insurance covers employees only.\n・Ask drivers to bring the 2026 logbook up to date now.\n\nIf you're unsure how a car is set up, just message me.",
-   "auto": true
+   "auto": true,
+   "archive": true
   },
   {
    "date": "2026-12-04",
    "title": "Note from Peter — Send HQ Korea's early-2027 tax dates now",
    "body": "If your HQ plans its first-quarter calendar in December, now is a good time to send them Korea's key dates for early 2027. January withholding tax for December pay is due January 11, since the 10th falls on a Sunday. The VAT final return for July–December is due January 25. Year-end settlement for employees must be filed by March 10, and the corporate tax return for a December year-end company by March 31. Sharing these dates now helps HQ line up approvals, cash and audit sign-off without a last-minute rush. If you'd like a one-page Korea calendar for your team, just ask me.",
-   "auto": true
+   "auto": true,
+   "archive": true
   },
   {
    "date": "2026-12-03",
@@ -117,55 +129,64 @@
    "date": "2026-12-02",
    "title": "Note from Peter — Look at your transfer pricing result before the books close",
    "body": "December is the last easy moment to check where your Korean entity's profit will land for 2026.\n\nIf your group policy targets a margin for the Korean subsidiary, run a quick forecast now and compare it with the target range. A year-end adjustment booked before closing is usually far simpler than fixing it after the audit, when invoices, VAT and customs values may all need to be revisited.\n\nThis week:\n・Ask HQ for the expected 2026 TP adjustment, if any.\n・Make sure the intercompany agreement actually allows it.\n・Agree who issues the invoice and when.\n\nA short call now can save weeks in March.",
-   "auto": true
+   "auto": true,
+   "archive": true
   },
   {
    "date": "2026-12-01",
    "title": "Note from Peter — Book your year-end stock count and fixed-asset check",
    "body": "Before the holidays start, I suggest putting your year-end stock count and fixed-asset check in the diary.\n\nYour auditor will usually want to observe the inventory count at or near December 31, and they will ask how the counted quantities tie to the books. A missed date can mean extra roll-forward work in January.\n\nTwo things to do this week:\n・Agree the count date, locations and team with your auditor.\n・Walk the office and warehouse with the fixed-asset register, and flag items that were scrapped, moved or never tagged.\n\nSmall clean-ups now make the HQ year-end package much smoother.",
-   "auto": true
+   "auto": true,
+   "archive": true
   },
   {
    "date": "2026-11-30",
    "title": "Note from Peter — Year-end client dinners and gifts: keep the right receipts",
    "body": "December is the season for client dinners and year-end gifts, so a small bookkeeping point before the invoices pile up.\n\nIn Korea, business entertainment of more than KRW 30,000 per occasion is only deductible for corporate tax if it is backed by qualifying evidence, such as a corporate card slip or a tax invoice. Cash receipts in someone's pocket usually don't count.\n\nTwo things I suggest this month:\n・Ask staff to use the corporate card for client meals and gifts.\n・Record who was entertained and why, while it is still fresh.\n\nIf HQ visitors are hosting events here, the same rule applies.",
-   "auto": true
+   "auto": true,
+   "archive": true
   },
   {
    "date": "2026-11-29",
    "title": "Note from Peter — Issue November's monthly e-tax invoices by December 10",
    "body": "A small VAT point that is easy to miss in a busy December: if your Korean entity issues one consolidated e-tax invoice per month to a customer, the invoice for November supplies must be issued by December 10, and transmitted to the National Tax Service by the next day.\n\nTwo things I suggest checking this week:\n・Is the November recharge or service fee to HQ or local customers confirmed, so the invoice can go out on time?\n・Has your e-invoicing system actually sent the invoices to the NTS, not just to the customer?\n\nLate issuance or transmission can lead to penalties. If you're unsure about a case, just message me.",
-   "auto": true
+   "auto": true,
+   "archive": true
   },
   {
    "date": "2026-11-28",
    "title": "Note from Peter — Treaty forms before year-end payments to HQ",
    "body": "Year-end is when many of you pay HQ for royalties, service fees or interest, so here is a quick check. If HQ wants the reduced tax-treaty withholding rate instead of the domestic rate, the Korean entity needs HQ's application for the reduced rate, with a current certificate of tax residence, before the payment is made. Without it, we have to withhold at the full domestic rate and HQ is left claiming a refund later. Please confirm the forms on file are still valid and that the beneficial owner named matches the invoice. If anything is missing, send it to me now rather than in the last week of December.",
-   "auto": true
+   "auto": true,
+   "archive": true
   },
   {
    "date": "2026-11-27",
    "title": "Note from Peter — Agree the year-end audit plan with your auditor now",
    "body": "With December 31 only a few weeks away, now is a good time to agree the year-end plan with your statutory auditor.\n\nHere's what I suggest confirming this week:\n・Will the auditor attend an inventory count, and on what date?\n・Who sends the bank, receivable and HQ balance confirmations, and when?\n・Which schedules (fixed assets, accruals, provisions) does the auditor expect first?\n・When does HQ need the audited numbers for group reporting?\n\nA short agreed timetable avoids a crowded January and February. If you'd like a simple year-end checklist, just message me.",
-   "auto": true
+   "auto": true,
+   "archive": true
   },
   {
    "date": "2026-11-26",
    "title": "Note from Peter — Reconcile intercompany balances before the December close",
    "body": "One small job that makes the year-end close with HQ much smoother: agree intercompany balances now, not in January.\n\nHere's what I suggest the Korean entity and HQ check together over the next few weeks:\n・Do both sides show the same receivable/payable for management fees, royalties and recharges?\n・Are any invoices still sitting unbooked on one side?\n・Is the same exchange rate convention being used for the balances?\n\nDifferences found in December are easy to fix. Found during the statutory audit, they take much longer. If you'd like a simple confirmation template, just message me.",
-   "auto": true
+   "auto": true,
+   "archive": true
   },
   {
    "date": "2026-11-25",
    "title": "Note from Peter — December 10 withholding: check HQ-paid pay and bonus timing",
    "body": "A quick reminder for the next few weeks: withholding tax and local income tax on November payroll are due by December 10 (Thursday) for monthly filers.\n\nBefore you file, two things are worth a look:\n・Did HQ pay any part of the assignee's November compensation offshore? It still needs to reach Korean payroll.\n・Are any year-end bonuses being approved now? The payment date decides which month's return they belong to, so agree it early with HQ.\n\nSemi-annual filers report later, in January. If you're unsure which group you're in, just message me.",
-   "auto": true
+   "auto": true,
+   "archive": true
   },
   {
    "date": "2026-11-24",
    "title": "Note from Peter — Getting assignees ready for year-end settlement",
    "body": "Korea's year-end tax settlement for 2026 salaries happens in early 2027, but the groundwork is much easier in December.\n\nA few things I suggest HQ and assignees check before the holidays:\n・Are the employee's address and residency details on file up to date?\n・Has HQ paid anything abroad (bonuses, housing, tax equalization) that Korean payroll hasn't seen yet?\n・Are dependants' details and supporting documents ready, including ones from overseas?\n・For flat-tax users, does that choice still make sense?\n\nSorting this out now saves a rushed January–February. If a simple checklist would help, just message me.",
-   "auto": true
+   "auto": true,
+   "archive": true
   },
   {
    "date": "2026-11-23",
