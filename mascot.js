@@ -7,15 +7,15 @@ var today=Y+'-'+p2(M)+'-'+p2(D),md=p2(M)+'-'+p2(D);
 function days(a,b){return Math.round((Date.UTC(+b.slice(0,4),+b.slice(5,7)-1,+b.slice(8))-Date.UTC(+a.slice(0,4),+a.slice(5,7)-1,+a.slice(8)))/864e5)}
 var ev=null;
 (C.events||[]).forEach(function(e){if(ev)return;var f=e.from.length==5?Y+'-'+e.from:e.from,t=e.to?(e.to.length==5?Y+'-'+e.to:e.to):f;if(today>=f&&today<=t)ev=e;});
-if(!ev)(C.dl||[]).forEach(function(e){if(ev)return;var d=e.d.length==5?Y+'-'+e.d:e.d;var n=days(today,d);if(n>=0&&n<=5)ev={acc:'sweat',msg:(n?C.dPre+n+' ':C.dDay+' ')+e.msg};});
-if(!ev&&D>=6&&D<=10){var n=10-D;ev={acc:'sweat',msg:(n?C.dPre+n+' ':C.dDay+' ')+C.wh};}
+if(!ev)(C.dl||[]).forEach(function(e){if(ev)return;var d=e.d.length==5?Y+'-'+e.d:e.d;var n=days(today,d);if(n>=0&&n<=5)ev={acc:'sweat',msg:(n?C.dPre+n+(C.dSuf||'')+' ':C.dDay+' ')+e.msg};});
+if(!ev&&D>=6&&D<=10){var n=10-D;ev={acc:'sweat',msg:(n?C.dPre+n+(C.dSuf||'')+' ':C.dDay+' ')+C.wh};}
 var MT=(C.mt&&C.mt[M])||[];var tips=(ev?[ev.msg]:[]).concat(MT,C.tips);
-var css='#msc{position:fixed;left:14px;bottom:'+C.bottom+'px;z-index:9990;display:flex;align-items:flex-end;gap:6px;font-family:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;pointer-events:none;animation:mscStroll 16s ease-in-out infinite alternate}'+
-'#msc .mb{pointer-events:auto;position:relative;width:84px;height:84px;cursor:pointer;animation:mscBob 2.4s ease-in-out infinite;filter:drop-shadow(0 4px 6px rgba(0,0,0,.2));-webkit-tap-highlight-color:transparent}'+
+var css='#msc{position:fixed;left:14px;bottom:'+C.bottom+'px;z-index:'+(C.z||9990)+';display:flex;align-items:flex-end;gap:6px;font-family:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;pointer-events:none;animation:mscStroll 16s ease-in-out infinite alternate}'+
+'#msc .mb{pointer-events:auto;position:relative;width:'+(C.size||84)+'px;height:'+(C.size||84)+'px;cursor:pointer;animation:mscBob 2.4s ease-in-out infinite;filter:drop-shadow(0 4px 6px rgba(0,0,0,.2));-webkit-tap-highlight-color:transparent}'+
 '#msc .mb.hop{animation:mscHop .6s ease-in-out 2}'+
 '#msc .v{position:absolute;inset:0;opacity:0;transition:opacity 1s}#msc .v.on{opacity:1}'+
 '#msc .acc{position:absolute;inset:0;pointer-events:none}'+
-'#msc .bub{pointer-events:auto;position:relative;max-width:220px;background:'+C.bub+';color:#1b1f27;border-radius:14px;padding:8px 26px 8px 11px;font-size:13px;line-height:1.4;box-shadow:0 3px 10px rgba(0,0,0,.15);margin-bottom:44px;opacity:0;transform:translateY(6px) scale(.96);transition:all .35s}'+
+'#msc .bub{pointer-events:auto;position:relative;max-width:220px;background:'+C.bub+';color:#1b1f27;border-radius:14px;padding:8px 26px 8px 11px;font-size:13px;line-height:1.4;box-shadow:0 3px 10px rgba(0,0,0,.15);margin-bottom:'+(C.size?Math.round(C.size*.55):44)+'px;opacity:0;transform:translateY(6px) scale(.96);transition:all .35s}'+
 '#msc .bub.on{opacity:1;transform:none}#msc .bub.ev{background:#fff0f3}'+
 '#msc .bub:before{content:"";position:absolute;left:-7px;bottom:12px;border:7px solid transparent;border-right-color:inherit;border-left:0}'+
 '#msc .bub b{display:block;font-size:11px;color:'+C.accent+';margin-bottom:2px}'+
@@ -32,7 +32,7 @@ var css='#msc{position:fixed;left:14px;bottom:'+C.bottom+'px;z-index:9990;displa
 '@keyframes mscWag{from{transform:rotate(-16deg)}to{transform:rotate(16deg)}}'+
 '@keyframes mscBlink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}'+
 '@keyframes mscSpark{0%,100%{transform:scale(.85) rotate(-6deg)}50%{transform:scale(1.1) rotate(6deg)}}'+
-'@media (max-width:600px){#msc .mb{width:64px;height:64px}#msc .bub{max-width:170px;font-size:12px;margin-bottom:32px}@keyframes mscStroll{0%{transform:translateX(0)}100%{transform:translateX(30px)}}}'+
+'@media (max-width:600px){#msc .mb{width:'+(C.msize||64)+'px;height:'+(C.msize||64)+'px}#msc .bub{max-width:170px;font-size:12px;margin-bottom:32px}@keyframes mscStroll{0%{transform:translateX(0)}100%{transform:translateX(30px)}}}'+
 '@media (prefers-reduced-motion:reduce){#msc,#msc *{animation:none!important}}@media print{#msc,#mscPeek{display:none}}';
 try{if(localStorage.getItem('mascotOff_'+C.id)==='1'&&!/[?&]mascot/.test(location.search)){addPeek();return;}}catch(e){}
 var st=document.createElement('style');st.textContent=css;document.head.appendChild(st);
