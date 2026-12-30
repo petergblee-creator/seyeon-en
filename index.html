@@ -270,9 +270,9 @@ a.lk:hover{border-color:var(--accent)}
 @media(max-width:600px){.lg-team{font-size:10px!important}.logo{font-size:15px;display:flex;align-items:center}.logo img{width:28px!important;height:26px!important}}
 </style>
 <style>
-.vhero{position:relative;background:#02040C;line-height:0;animation:none!important}
-.vhero video{display:block;width:100%;height:min(56.25vw,calc(100vh - 104px));min-height:200px;object-fit:cover}
-@media(min-aspect-ratio:21/9){.vhero video{object-fit:contain}}
+.vhero{background:#F1F6FD;padding:20px 0;line-height:0;animation:none!important}
+.vbox{position:relative;width:min(75vw,calc((100vh - 260px)*16/9));min-width:min(92vw,560px);margin:0 auto;border-radius:10px;overflow:hidden;background:#02040C;box-shadow:0 6px 22px rgba(11,42,107,.18)}
+.vhero video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
 .vsnd{position:absolute;right:16px;bottom:16px;min-height:40px;padding:0 14px;background:rgba(2,4,12,.6);color:#fff;border:1px solid rgba(255,255,255,.55);border-radius:20px;font:700 13px/1 inherit;font-family:inherit;cursor:pointer}
 @media(max-width:600px){.vsnd{right:8px;bottom:8px;min-height:32px;padding:0 10px;font-size:11px}}
 .hero-s{padding:48px 0}.hero-s h1{font-size:clamp(28px,3.6vw,42px)}
@@ -314,8 +314,8 @@ a.lk:hover{border-color:var(--accent)}
 
 <!-- HERO -->
 <div class="vhero" id="top">
-  <video src="video/intro-en-white.mp4" poster="video/intro-en-white-poster.jpg" autoplay muted loop playsinline preload="auto" aria-label="Introduction video: Seyeon Accounting Corp."></video>
-  <button type="button" class="vsnd" data-on="Sound off" data-off="Sound on">Sound on</button>
+  <div class="vbox"><video src="video/intro-en-white2.mp4" poster="video/intro-en-white2-poster.jpg" autoplay muted loop playsinline preload="auto" aria-label="Introduction video: Seyeon Accounting Corp."></video>
+  <button type="button" class="vsnd" data-on="Sound off" data-off="Sound on">Sound on</button></div>
 </div>
 <div class="hero hero-s">
   <div class="wrap hero-grid">
@@ -340,7 +340,7 @@ a.lk:hover{border-color:var(--accent)}
     </div>
     <div class="hero-row">
       <div class="hero-me">
-        <img src="img/profile-white.jpg" alt="Peter Lee, CPA">
+        <img src="img/profile-white2.jpg" alt="Peter Lee, CPA">
         <div><b>Peter Lee</b><span>CPA · Vice President</span></div>
       </div>
       <a class="hero-loc" href="https://naver.me/FuzCEdnj" target="_blank" rel="noopener">
@@ -502,7 +502,7 @@ a.lk:hover{border-color:var(--accent)}
       <h2>A CPA who has sat on the HQ side, too</h2>
     </div>
     <div class="profile reveal">
-      <img class="photo" src="img/profile-white.jpg" alt="Peter Lee" style="object-fit:cover">
+      <img class="photo" src="img/profile-white2.jpg" alt="Peter Lee" style="object-fit:cover">
       <div>
         <h3>Peter Lee <span style="font-size:17px;color:var(--muted);font-weight:500">(Lee Gyubum)</span></h3>
         <div class="role">Vice President · Seyeon Accounting Corp.</div>
