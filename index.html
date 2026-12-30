@@ -269,6 +269,15 @@ a.lk:hover{border-color:var(--accent)}
 .nt-more{margin-top:10px;background:none;border:1px solid var(--line);border-radius:4px;padding:6px 14px;font:inherit;font-size:13px;color:var(--blue);cursor:pointer}
 @media(max-width:600px){.lg-team{font-size:10px!important}.logo{font-size:15px;display:flex;align-items:center}.logo img{width:28px!important;height:26px!important}}
 </style>
+<style>
+.vhero{position:relative;background:#02040C;line-height:0;animation:none!important}
+.vhero video{display:block;width:100%;height:min(56.25vw,calc(100vh - 104px));min-height:200px;object-fit:cover}
+@media(min-aspect-ratio:21/9){.vhero video{object-fit:contain}}
+.vsnd{position:absolute;right:16px;bottom:16px;min-height:40px;padding:0 14px;background:rgba(2,4,12,.6);color:#fff;border:1px solid rgba(255,255,255,.55);border-radius:20px;font:700 13px/1 inherit;font-family:inherit;cursor:pointer}
+@media(max-width:600px){.vsnd{right:8px;bottom:8px;min-height:32px;padding:0 10px;font-size:11px}}
+.hero-s{padding:48px 0}.hero-s h1{font-size:clamp(28px,3.6vw,42px)}
+.hero details.hmore{background:none;border:0;box-shadow:none;padding:0;margin-top:16px;font-size:14.5px;color:#dbe8f7;max-width:640px}.hero details.hmore summary{padding:0;cursor:pointer;font-weight:700;color:#9cc3f5}.hero details.hmore p{margin-top:8px;padding:0;color:#dbe8f7}
+</style>
 </head>
 <body>
 
@@ -304,15 +313,15 @@ a.lk:hover{border-color:var(--accent)}
 </header>
 
 <!-- HERO -->
-<div class="hero" id="top">
-  <video class="hero-bg" autoplay muted loop playsinline preload="auto" onerror="this.remove()"><source src="hero.mp4" type="video/mp4" onerror="this.parentNode.remove()"></video>
-  <div class="hero-shade"></div>
+<div class="vhero" id="top">
+  <video src="video/intro-en-white.mp4" poster="video/intro-en-white-poster.jpg" autoplay muted loop playsinline preload="auto" aria-label="Introduction video: Seyeon Accounting Corp."></video>
+  <button type="button" class="vsnd" data-on="Sound off" data-off="Sound on">Sound on</button>
+</div>
+<div class="hero hero-s">
   <div class="wrap hero-grid">
   <div>
     <div class="eyebrow reveal">Korea Accounting · Tax · Payroll · Audit</div>
     <h1 class="reveal">One contact point.<br>English &amp; Japanese, both welcome.</h1>
-    <p class="lead reveal">Bookkeeping, tax filings, payroll and audit support for foreign-invested companies in Korea — handled end to end by a CPA licensed in both Korea and the US. You get one point of contact, HQ-ready reporting, and straight answers.</p>
-    <p class="reach reveal">Serving companies headquartered worldwide — including the US, Canada, Europe, Japan and China.</p>
     <div class="cta reveal">
       <a href="https://docs.google.com/forms/d/e/1FAIpQLSfcsE9aNQRGk7tiTajSVkkfWakgUhkjI3AzBmCR2_6bE2JE-w/viewform" target="_blank" rel="noopener" class="btn primary">Request a Free Consultation <small style="font-weight:500;opacity:.8">(Google Form · 1 min)</small></a>
       <a href="#services" class="btn ghost">See What's Included</a>
@@ -320,6 +329,7 @@ a.lk:hover{border-color:var(--accent)}
     <div class="badges reveal">
       <span>Licensed CPA in Korea</span><span>Licensed CPA in the US (Washington)</span><span>Big Four alumnus</span><span>Reply within one business day</span>
     </div>
+    <details class="hmore reveal"><summary>Read more</summary><p>Bookkeeping, tax filings, payroll and audit support for foreign-invested companies in Korea — handled end to end by a CPA licensed in both Korea and the US. You get one point of contact, HQ-ready reporting, and straight answers.</p><p>Serving companies headquartered worldwide — including the US, Canada, Europe, Japan and China.</p></details>
     <p class="langs reveal">Consultations in English or Japanese — no interpreter needed</p>
   </div>
   <div class="hero-side reveal">
@@ -328,10 +338,9 @@ a.lk:hover{border-color:var(--accent)}
       <div id="nt-list"></div>
       <button class="nt-more" id="nt-more" hidden>View all notices</button>
     </div>
-    <div class="hero-video"><video src="video/intro-en.mp4" poster="video/intro-en-poster.jpg" autoplay muted loop playsinline controls preload="auto" aria-label="Introduction video"></video></div>
     <div class="hero-row">
       <div class="hero-me">
-        <img src="img/profile.jpg" alt="Peter Lee, CPA">
+        <img src="img/profile-white.jpg" alt="Peter Lee, CPA">
         <div><b>Peter Lee</b><span>CPA · Vice President</span></div>
       </div>
       <a class="hero-loc" href="https://naver.me/FuzCEdnj" target="_blank" rel="noopener">
@@ -493,7 +502,7 @@ a.lk:hover{border-color:var(--accent)}
       <h2>A CPA who has sat on the HQ side, too</h2>
     </div>
     <div class="profile reveal">
-      <img class="photo" src="img/profile.jpg" alt="Peter Lee" style="object-fit:cover">
+      <img class="photo" src="img/profile-white.jpg" alt="Peter Lee" style="object-fit:cover">
       <div>
         <h3>Peter Lee <span style="font-size:17px;color:var(--muted);font-weight:500">(Lee Gyubum)</span></h3>
         <div class="role">Vice President · Seyeon Accounting Corp.</div>
@@ -760,6 +769,15 @@ var KR_HOL = { '2026-1-1': '신정', '2026-2-16': '설날', '2026-2-17': '설날
 })();
 </script>
 <script>{try{const d=new Date(Date.now()-2*864e5);document.getElementById('lg-upd').textContent='Last updated '+d.toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'});}catch(e){}}</script>
+<script>
+(function(){
+var on=false;
+function V(){return document.querySelector('.vhero video');}
+function keep(){var v=V();if(!v)return;if(!on&&!v.muted)v.muted=true;if(v.paused&&!document.hidden){var p=v.play();if(p&&p.catch)p.catch(function(){});}}
+document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.vsnd');if(!b)return;on=!on;var v=V();if(on)v.currentTime=0;v.muted=!on;b.textContent=on?b.getAttribute('data-on'):b.getAttribute('data-off');keep();});
+document.addEventListener('visibilitychange',keep);setInterval(keep,800);
+})();
+</script>
 <script src="/mascot.js?v=5" defer></script>
 </body>
 </html>
